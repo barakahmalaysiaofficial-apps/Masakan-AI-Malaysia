@@ -1,0 +1,8 @@
+{
+  "name": "DapurAI - Pembantu Masakan Pintar",
+  "description": "Aplikasi masakan dikuasakan AI untuk menjana resipi, mengecam bahan melalui foto, dan memberikan panduan suara langkah demi langkah dalam Bahasa Melayu dan Inggeris.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
